@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "docusaurus": "cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus",
-    "start": "cross-env IGNORE_PEER_DEPENDENCIES=react TYPEDOC_WATCH=true docusaurus start",
-    "build": "cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus build",
+    "start": "node init && cross-env IGNORE_PEER_DEPENDENCIES=react TYPEDOC_WATCH=true docusaurus start",
+    "build": "node init && cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus build",
     "swizzle": "cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus swizzle",
     "deploy": "cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus deploy",
     "clear": "cross-env IGNORE_PEER_DEPENDENCIES=react docusaurus clear",
