@@ -9,6 +9,7 @@ dist
 npm
 !scripts/npm
 .DS_Store
+.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -22,6 +23,7 @@ playwright-report
 
 npm-debug.log*
 
+.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -35,7 +37,3 @@ npm-debug.log*
 .idea/**/shelf
 
 .idea
-temp_auto_push.bat
-temp_interactive_push.bat
-branch_structure.json
-config.bat

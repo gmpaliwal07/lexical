@@ -4,9 +4,9 @@
   "version": "0.38.2",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
+    "dev": "vite",
     "monorepo:dev": "vite -c vite.config.monorepo.ts",
-    "build": "node init && vite build",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "stackblitz": {
